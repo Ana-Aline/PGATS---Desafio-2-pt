@@ -1,0 +1,24 @@
+{
+  "name": "pgats---desafio-2-pt",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ana-Aline/PGATS---Desafio-2-pt.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Ana-Aline/PGATS---Desafio-2-pt/issues"
+  },
+  "homepage": "https://github.com/Ana-Aline/PGATS---Desafio-2-pt#readme",
+  "description": "",
+  "type": "module",
+  "dependencies": {
+    "mocha": "^11.7.5"
+  }
+}
